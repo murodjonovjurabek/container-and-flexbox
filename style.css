@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+    .container{
+        max-width: 1240px;
+        margin: 0 auto;
+        padding: 0;
+    }
+    body{
+        background-color: #cd5d5d;
+    }
+    h1{
+  font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+
+    }
+    span{
+color: #f8fd0d;
+    }
+    ul{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    h2{
+        font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+    }
+    a{
+        color: black;
+    }
+    .item{
+        width: 300px;
+        background: #000000;
+        color: white;
+        text-align: center;
+        justify-content: space-between;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        }
+    .tex{
+          display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+        padding: 30px 24px;
+        gap: 20px;
+        padding-top: 20px;
+        }
+    .text>h3{
+       font-family: Inter;
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 24px;
+      leading-trim: NONE;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-align: center;
+      vertical-align: middle;
+ }
+ .text>p{
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 13px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+ }
+.as{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 100px;
+    
+}
